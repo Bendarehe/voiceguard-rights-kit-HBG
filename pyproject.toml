@@ -38,8 +38,8 @@ Repository = "https://github.com/Bendarehe/voiceguard-rights-kit-HBG"
 [project.optional-dependencies]
 dev = [
   "bandit[toml]>=1.7,<2",
-  "mypy>=1.10,<2",
-  "pytest>=8,<9",
+  "mypy>=1.10,<3",
+  "pytest>=8,<10",
   "pytest-cov>=5,<8",
   "respx>=0.21,<1",
   "ruff>=0.6,<1",
