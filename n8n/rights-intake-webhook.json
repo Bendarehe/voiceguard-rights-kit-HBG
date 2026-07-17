@@ -1,0 +1,33 @@
+{
+  "name": "VoiceGuard - Rights Intake",
+  "nodes": [
+    {
+      "parameters": {"httpMethod": "POST", "path": "voiceguard-rights", "responseMode": "onReceived"},
+      "id": "webhook",
+      "name": "Rights Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {"value1": "={{$json.decision.queue}}", "operation": "equals", "value2": "data-protection"}
+          ]
+        }
+      },
+      "id": "route",
+      "name": "Is data protection request?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [250, 0]
+    }
+  ],
+  "connections": {
+    "Rights Webhook": {"main": [[{"node": "Is data protection request?", "type": "main", "index": 0}]]}
+  },
+  "active": false,
+  "settings": {"executionOrder": "v1"},
+  "versionId": "voiceguard-0.1.0"
+}

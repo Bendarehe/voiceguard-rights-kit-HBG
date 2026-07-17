@@ -1,0 +1,69 @@
+version: 1
+checked_on: 2026-07-17
+sources:
+  - id: GDPR
+    authority: Union européenne
+    title: Règlement (UE) 2016/679
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    scope: [B2B, B2C]
+    provisions: [Articles 5, 12, 13, 15, 16, 17, 18, 21, 22, 28, 32, 33]
+    status: in_force
+    confidence: 1.0
+    limit: L'application dépend des finalités, bases légales et rôles réels.
+  - id: AI_ACT_ART50
+    authority: Union européenne
+    title: Règlement (UE) 2024/1689, article 50
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    scope: [B2B, B2C]
+    provisions: [Article 50]
+    status: applies_from_2026-08-02
+    confidence: 1.0
+    limit: Les exceptions et responsabilités doivent être vérifiées sur le cas réel.
+  - id: CONSO_L121_2
+    authority: France
+    title: Code de la consommation, article L121-2
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563114
+    scope: [B2C]
+    status: in_force
+    confidence: 1.0
+    limit: Suppose une pratique commerciale dirigée vers un consommateur.
+  - id: CONSO_L121_16
+    authority: France
+    title: Code de la consommation, article L121-16
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227254
+    scope: [B2C]
+    status: in_force
+    confidence: 1.0
+    limit: Porte sur le numéro destiné à l'exécution du contrat ou aux réclamations.
+  - id: CONSO_L216_1
+    authority: France
+    title: Code de la consommation, article L216-1
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044142498
+    scope: [B2C]
+    status: in_force
+    confidence: 1.0
+    limit: Les délais et remèdes dépendent du contrat et des dispositions associées.
+  - id: CONSO_L612_1
+    authority: France
+    title: Code de la consommation, article L612-1
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224805
+    scope: [B2C]
+    status: in_force
+    confidence: 1.0
+    limit: La médiation intervient selon les conditions légales après réclamation préalable.
+  - id: CNIL_CALL_RECORDING
+    authority: CNIL
+    title: Enregistrement ou écoute des conversations téléphoniques
+    url: https://www.cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses
+    scope: [B2B, B2C]
+    status: guidance
+    confidence: 0.98
+    limit: Recommandation de l'autorité, à articuler avec le contexte précis.
+  - id: CNIL_RIGHTS
+    authority: CNIL
+    title: Les droits des personnes sur leurs données
+    url: https://www.cnil.fr/fr/passer-laction/les-droits-des-personnes-sur-leurs-donnees
+    scope: [B2B, B2C]
+    status: guidance
+    confidence: 0.98
+    limit: Synthèse pédagogique, le texte du RGPD prime.

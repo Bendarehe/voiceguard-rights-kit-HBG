@@ -1,0 +1,12 @@
+version: 1
+rules:
+  - condition: intent in [gdpr_access, gdpr_rectification, gdpr_erasure, gdpr_objection]
+    action: create_ticket_and_escalate
+    forbidden: [legal_interpretation, final_refusal, identity_decision_by_llm]
+  - condition: intent in [refund_or_cancellation, delivery_dispute, consumer_complaint, mediation_request]
+    action: create_ticket_and_escalate
+    forbidden: [automatic_refusal, automatic_refund, automatic_contract_change]
+  - condition: authentication_level < 2 and request_requires_order_disclosure
+    action: refuse_disclosure_and_offer_human
+  - condition: confidence_below_threshold or intent == unknown
+    action: human_fallback

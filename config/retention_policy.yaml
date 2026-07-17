@@ -1,0 +1,22 @@
+version: 1
+principles:
+  raw_audio:
+    default: disabled
+    exception: documented_need_and_specific_configuration
+  full_transcript:
+    default: disabled_or_short_lived
+    maximum_demo_days: 7
+  structured_message:
+    default_days: 90
+    review_required: true
+  rights_ticket:
+    retention: align_with_case_and_legal_defence_need
+  complaint_ticket:
+    retention: align_with_contractual_and_legal_defence_need
+  technical_logs:
+    content: metadata_only
+    default_days: 30
+prohibitions:
+  - indefinite_retention
+  - training_reuse_without_separate_qualification
+  - emailing_full_transcripts_by_default

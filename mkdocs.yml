@@ -1,0 +1,40 @@
+site_name: VoiceGuard Rights Kit
+site_description: Agents vocaux, droits clients, réclamations et conformité opérationnelle
+repo_name: voiceguard-rights-kit
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Accueil: index.md
+  - Architecture:
+      - Vue technique: architecture.md
+      - Modèle de sécurité: security-model.md
+      - ADR-0001: adr/0001-deterministic-local-first-gateway.md
+  - Audit:
+      - Cadrage: audit/01-cadrage.md
+      - Matrice des droits: audit/02-matrice-droits.md
+      - Go / No-Go: audit/03-go-no-go.md
+  - Playbooks:
+      - Information vocale: playbooks/01-information-vocale.md
+      - Exercice des droits: playbooks/02-droits-rgpd.md
+      - Réclamations: playbooks/03-reclamations.md
+      - Incident: playbooks/04-incident.md
+      - Tests: playbooks/05-tests.md
+  - Modèles:
+      - Questionnaire client: modeles/01-questionnaire.md
+      - Registre de preuves: modeles/02-registre-preuves.md
+      - Compte rendu d'audit: modeles/03-rapport.md
+  - Classroom:
+      - Architecture: classroom/index.md
+  - Runbooks:
+      - Release: runbooks/release.md
+  - Sources: sources.md
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true

@@ -1,0 +1,10 @@
+order,course,access,unlock,primary_asset
+0,Commence ici,Open,Immediate,courses/course-0-commence-ici.md
+1,Le vrai périmètre,Operator tier,Immediate,courses/course-1-vrai-perimetre.md
+2,Les droits qui entrent par téléphone,Operator tier,Day 1,courses/course-2-droits-telephone.md
+3,Commandes retards et réclamations,Operator tier,Day 2,courses/course-3-commandes-reclamations.md
+4,Le LLM ne décide pas,Operator tier,Day 3,courses/course-4-llm-ne-decide-pas.md
+5,Conservation et sous-traitants,Operator tier,Day 4,courses/course-5-conservation-fournisseurs.md
+6,Tester comme un contrôleur et un client furieux,Operator tier,Day 5,courses/course-6-tester.md
+7,Vendre et livrer,Operator tier,Day 6,courses/course-7-vendre-livrer.md
+8,Expert Review,Expert Review tier,Private,courses/course-8-expert-review.md

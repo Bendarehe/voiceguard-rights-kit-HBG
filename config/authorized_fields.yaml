@@ -1,0 +1,14 @@
+version: 1
+voice_response_allowlist:
+  - public_status
+  - estimated_dispatch_date
+  - last_updated_at
+  - next_human_action
+never_disclose:
+  - other_customers
+  - internal_comments
+  - margins
+  - employee_personal_numbers
+  - complete_order_file
+  - security_tokens
+  - legal_assessment

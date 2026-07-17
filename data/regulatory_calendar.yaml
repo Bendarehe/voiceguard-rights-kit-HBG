@@ -1,0 +1,12 @@
+version: 1
+milestones:
+  - id: ai_act_article_50
+    date: 2026-08-02
+    status: future_at_initial_release
+    action: Vérifier le message de transparence et la documentation de l'interaction IA.
+    source_id: AI_ACT_ART50
+  - id: annual_source_review
+    date: 2027-01-15
+    status: internal_review
+    action: Revalider toutes les sources, dates, liens et interprétations opérationnelles.
+    source_id: INTERNAL
