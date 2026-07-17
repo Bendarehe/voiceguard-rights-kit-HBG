@@ -1,6 +1,8 @@
 site_name: VoiceGuard Rights Kit
 site_description: Agents vocaux, droits clients, réclamations et conformité opérationnelle
-repo_name: voiceguard-rights-kit
+site_url: https://bendarehe.github.io/voiceguard-rights-kit-HBG/
+repo_name: Bendarehe/voiceguard-rights-kit-HBG
+repo_url: https://github.com/Bendarehe/voiceguard-rights-kit-HBG
 theme:
   name: material
   language: fr

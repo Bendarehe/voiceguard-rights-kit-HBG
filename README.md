@@ -80,11 +80,11 @@ Après extraction du dossier :
 git init
 git add .
 git commit -m "feat: initial VoiceGuard Rights Kit"
-git remote add origin https://github.com/Bendarehe/voiceguard-rights-kit.git
+git remote add origin https://github.com/Bendarehe/voiceguard-rights-kit-HBG.git
 git push -u origin main
 ```
 
-Le workflow `docs.yml` construit le site en mode strict. Pour publier avec GitHub Pages, il faut d'abord que le dépôt et le plan GitHub supportent Pages, puis ajouter une étape `upload-pages-artifact` / `deploy-pages`.
+Le workflow `docs.yml` construit le site en mode strict sur PR et publie GitHub Pages sur chaque push vers `main`.
 
 ## Déploiement Docker
 

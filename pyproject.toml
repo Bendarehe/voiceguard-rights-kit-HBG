@@ -31,6 +31,10 @@ dependencies = [
   "uvicorn[standard]>=0.30,<1",
 ]
 
+[project.urls]
+Homepage = "https://bendarehe.github.io/voiceguard-rights-kit-HBG/"
+Repository = "https://github.com/Bendarehe/voiceguard-rights-kit-HBG"
+
 [project.optional-dependencies]
 dev = [
   "bandit[toml]>=1.7,<2",

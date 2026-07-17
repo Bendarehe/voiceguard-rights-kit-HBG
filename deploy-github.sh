@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REMOTE_URL="${1:-https://github.com/Bendarehe/voiceguard-rights-kit.git}"
+REMOTE_URL="${1:-https://github.com/Bendarehe/voiceguard-rights-kit-HBG.git}"
 
 if ! command -v gh >/dev/null 2>&1; then
   echo "GitHub CLI (gh) est requis : https://cli.github.com/" >&2
@@ -26,4 +26,4 @@ fi
 
 git push -u origin main
 
-echo "Repo publié. Activez ensuite Settings > Pages > GitHub Actions."
+echo "Repo publié. Le workflow Docs publie GitHub Pages si Pages est activé en mode GitHub Actions."
