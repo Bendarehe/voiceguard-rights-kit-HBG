@@ -19,7 +19,7 @@ make ci
 2. Créer une branche courte depuis `main`.
 3. Ouvrir une pull request avec preuves de validation.
 4. Merger uniquement si tous les checks bloquants sont verts.
-5. Vérifier GitHub Pages après le déploiement docs.
+5. Vérifier que le workflow Docs construit le site. Déployer GitHub Pages seulement si le plan GitHub du dépôt le permet.
 
 ## Rollback
 

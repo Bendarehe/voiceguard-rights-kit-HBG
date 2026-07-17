@@ -84,7 +84,7 @@ git remote add origin https://github.com/Bendarehe/voiceguard-rights-kit.git
 git push -u origin main
 ```
 
-Le workflow `docs.yml` construit le site. Pour publier avec GitHub Pages, activer **Settings → Pages → Source: GitHub Actions**.
+Le workflow `docs.yml` construit le site en mode strict. Pour publier avec GitHub Pages, il faut d'abord que le dépôt et le plan GitHub supportent Pages, puis ajouter une étape `upload-pages-artifact` / `deploy-pages`.
 
 ## Déploiement Docker
 
