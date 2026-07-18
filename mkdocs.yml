@@ -1,42 +1,74 @@
-site_name: VoiceGuard Rights Kit
-site_description: Agents vocaux, droits clients, réclamations et conformité opérationnelle
+site_name: VoiceGuard · HBG
+site_description: La couche de gouvernance opérationnelle des agents vocaux, par Helix Bridge Group.
 site_url: https://bendarehe.github.io/voiceguard-rights-kit-HBG/
 repo_name: Bendarehe/voiceguard-rights-kit-HBG
 repo_url: https://github.com/Bendarehe/voiceguard-rights-kit-HBG
 theme:
   name: material
   language: fr
+  logo: assets/brand/hbg-mark.webp
+  favicon: assets/brand/favicon.png
+  font: false
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.highlight
+    - search.share
+    - search.suggest
     - content.code.copy
 nav:
-  - Accueil: index.md
-  - Architecture:
-      - Vue technique: architecture.md
-      - Modèle de sécurité: security-model.md
-      - ADR-0001: adr/0001-deterministic-local-first-gateway.md
-  - Audit:
-      - Cadrage: audit/01-cadrage.md
+  - VoiceGuard: index.md
+  - Méthode HBG:
+      - Doctrine: methode.md
+      - Cadrage du traitement: audit/01-cadrage.md
       - Matrice des droits: audit/02-matrice-droits.md
-      - Go / No-Go: audit/03-go-no-go.md
+      - Décision Go / No-Go: audit/03-go-no-go.md
   - Playbooks:
       - Information vocale: playbooks/01-information-vocale.md
       - Exercice des droits: playbooks/02-droits-rgpd.md
       - Réclamations: playbooks/03-reclamations.md
       - Incident: playbooks/04-incident.md
-      - Tests: playbooks/05-tests.md
+      - Tests adversariaux: playbooks/05-tests.md
+  - Système:
+      - Vue technique: architecture.md
+      - Modèle de sécurité: security-model.md
+      - ADR-0001: adr/0001-deterministic-local-first-gateway.md
+      - Registre normatif: sources.md
   - Modèles:
       - Questionnaire client: modeles/01-questionnaire.md
       - Registre de preuves: modeles/02-registre-preuves.md
       - Compte rendu d'audit: modeles/03-rapport.md
-  - Classroom:
-      - Architecture: classroom/index.md
-  - Runbooks:
+  - Opérer:
+      - Programme Operator: classroom/index.md
       - Release: runbooks/release.md
-  - Sources: sources.md
+plugins:
+  - search:
+      lang: fr
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - tables
+  - pymdownx.details
+  - pymdownx.superfences
   - toc:
       permalink: true
+extra_css:
+  - stylesheets/hbg.css
+extra_javascript:
+  - javascripts/voiceguard.js
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Bendarehe/voiceguard-rights-kit-HBG
+      name: VoiceGuard Rights Kit sur GitHub
+copyright: Helix Bridge Group · Clarté · Décisions · Preuves

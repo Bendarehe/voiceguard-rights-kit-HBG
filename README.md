@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="docs/assets/brand/hbg-signature.webp" alt="Helix Bridge Group — Clarté, Décisions, Preuves" width="880">
+</p>
+
 # VoiceGuard Rights Kit
 
-> **Agents vocaux : préserver les droits clients, les réclamations et la preuve sans transformer chaque appel en dossier juridique.**
+> **La couche de gouvernance qui sait quand un agent vocal peut répondre, quand il doit se taire et comment prouver la reprise humaine.**
 
-VoiceGuard Rights Kit est un module opérationnel pour auditer, configurer et tester un agent vocal qui traite des demandes liées à une commande, un SAV ou une réclamation.
+VoiceGuard Rights Kit est conçu par **Helix Bridge Group** pour auditer, configurer et tester un agent vocal qui traite des demandes liées à une commande, un SAV ou une réclamation.
+
+[Explorer l'expérience VoiceGuard](https://bendarehe.github.io/voiceguard-rights-kit-HBG/) · [Lire la méthode HBG](https://bendarehe.github.io/voiceguard-rights-kit-HBG/methode/) · [Examiner l'architecture](https://bendarehe.github.io/voiceguard-rights-kit-HBG/architecture/)
 
 Il couvre quatre risques souvent séparés à tort :
 
@@ -15,7 +21,9 @@ Le kit ne certifie aucune solution « conforme par nature ». Il fournit des con
 
 ## Ce que contient le repo
 
-- une documentation MkDocs prête pour GitHub Pages ;
+- une expérience documentaire HBG publiée sur GitHub Pages ;
+- un Decision Lab interactif relié aux politiques de la gateway ;
+- une méthode de décision, du cadrage à la preuve ;
 - une matrice de qualification B2B/B2C ;
 - des scripts d'information vocale à deux niveaux ;
 - un playbook d'exercice des droits ;
@@ -65,7 +73,7 @@ make docs-build
 
 `make ci` exécute toute la chaîne bloquante utilisée par GitHub Actions.
 
-## Documentation locale
+## Expérience documentaire locale
 
 ```bash
 make install-dev
@@ -92,7 +100,7 @@ Le workflow `docs.yml` construit le site en mode strict sur PR et publie GitHub 
 docker compose up --build
 ```
 
-## Modèle commercial recommandé
+## Modèle d'engagement recommandé
 
 - **Diagnostic express** : 790 à 1 290 € HT ;
 - **Audit + configuration + preuves** : 1 990 à 3 490 € HT ;

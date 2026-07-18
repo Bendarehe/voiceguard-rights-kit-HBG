@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE.md" }
 authors = [
-  { name = "HelixBridge Group" }
+  { name = "Helix Bridge Group" }
 ]
 keywords = ["voice-agent", "gdpr", "consumer-rights", "fastapi", "compliance"]
 classifiers = [
