@@ -1033,7 +1033,7 @@ body {
 
 @keyframes hbg-reveal {
   from {
-    opacity: 0.45;
+    opacity: 1;
     transform: translateY(1.25rem);
   }
 
